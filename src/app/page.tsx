@@ -61,7 +61,7 @@ export default function LandingPage() {
         {
           text: "See Our Work",          href: "#features"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/shoulder-view-african-american-startup-employee-looking-laptop-screen-with-business-analytics-charts-sitting-desk-close-focus-portable-computer-display-with-sales-results_482257-38698.jpg"
+      imageSrc="https://img.b2bpic.net/premium-photo/handshake-laptop-office-with-lens-flare-crm-thank-you-with-greeting-welcome-staff-tech-business-people-working-company-morning-meeting-with-computer-b2b_590464-353622.jpg?id=223394575"
       imageAlt="Marketing agency team collaboration"
       showDimOverlay={true}
       showBlur={true}
@@ -200,7 +200,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterBaseReveal
-      logoText="GrowthCatalyst"
+      logoText="TDV."
       columns={[
         {
           title: "Services",          items: [
@@ -239,7 +239,7 @@ export default function LandingPage() {
           ],
         },
       ]}
-      copyrightText="© 2024 GrowthCatalyst Agency. All rights reserved."
+      copyrightText="© 2024 TDV. Agency. All rights reserved."
     />
   </div>
       </ReactLenis>
