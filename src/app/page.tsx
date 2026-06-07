@@ -49,7 +49,7 @@ export default function LandingPage() {
       ]}
       button={{
         text: "See Our Work",        href: "#features"}}
-      brandName="GrowthCatalyst Agency"
+      brandName="TDV."
     />
   </div>
 
@@ -76,7 +76,7 @@ export default function LandingPage() {
       description="We are a full-service marketing agency dedicated to helping B2B and e-commerce businesses achieve exceptional growth and ROI. Our data-driven approach ensures every strategy is tailored for your unique challenges."
       subdescription="From SEO to paid media, content creation to conversion optimization, our team delivers integrated solutions designed for measurable impact."
       icon={Sparkles}
-      imageSrc="http://img.b2bpic.net/free-photo/coworkers-use-technology-office_482257-120242.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ep3bZCXIgKtfCOlEPiXPXMrXMK/uploaded-1780862203061-mcv7r0sq.png"
       imageAlt="Marketing team collaborating on a strategy, looking at charts"
       mediaAnimation="blur-reveal"
     />
@@ -172,11 +172,11 @@ export default function LandingPage() {
       tag="Insights & Case Studies"
       blogs={[
         {
-          id: "blog-1",          category: "SEO",          title: "How B2B SaaS Increased Organic Leads by 150%",          excerpt: "A deep dive into our SEO strategy that delivered massive organic growth for a leading SaaS platform. Learn about keyword research, content clusters, and technical optimizations.",          imageSrc: "http://img.b2bpic.net/free-photo/young-influencer-checks-phone-with-mockup-screen-activity-social-media_482257-126521.jpg",          imageAlt: "SEO strategy dashboard",          authorName: "Jane Doe",          authorAvatar: "http://img.b2bpic.net/free-photo/medium-shot-woman-holding-smartphone_23-2150208247.jpg",          date: "May 1, 2024"},
+          id: "blog-1",          category: "SEO",          title: "How B2B SaaS Increased Organic Leads by 150%",          excerpt: "A deep dive into our SEO strategy that delivered massive organic growth for a leading SaaS platform. Learn about keyword research, content clusters, and technical optimizations.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ep3bZCXIgKtfCOlEPiXPXMrXMK/uploaded-1780862218691-zr939xp1.png",          imageAlt: "SEO strategy dashboard",          authorName: "Jane Doe",          authorAvatar: "http://img.b2bpic.net/free-photo/medium-shot-woman-holding-smartphone_23-2150208247.jpg",          date: "May 1, 2024"},
         {
-          id: "blog-2",          category: "Paid Ads",          title: "E-commerce Success: Achieving 5x ROAS with Google Ads",          excerpt: "Discover how we optimized Google Ads campaigns for an e-commerce client, significantly boosting their revenue and return on ad spend through precise targeting and ad copy.",          imageSrc: "http://img.b2bpic.net/free-photo/laptop-with-pie-charts-it-pen_1232-1193.jpg",          imageAlt: "Paid advertising campaign chart",          authorName: "John Smith",          authorAvatar: "http://img.b2bpic.net/free-photo/front-view-smiley-man-posing_23-2150171293.jpg",          date: "April 15, 2024"},
+          id: "blog-2",          category: "Paid Ads",          title: "E-commerce Success: Achieving 5x ROAS with Google Ads",          excerpt: "Discover how we optimized Google Ads campaigns for an e-commerce client, significantly boosting their revenue and return on ad spend through precise targeting and ad copy.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ep3bZCXIgKtfCOlEPiXPXMrXMK/uploaded-1780862203061-b9v24ppx.png",          imageAlt: "Paid advertising campaign chart",          authorName: "John Smith",          authorAvatar: "http://img.b2bpic.net/free-photo/front-view-smiley-man-posing_23-2150171293.jpg",          date: "April 15, 2024"},
         {
-          id: "blog-3",          category: "Content Marketing",          title: "Crafting Engaging Content That Converts for Tech Startups",          excerpt: "Learn the secrets behind creating content that not only attracts but also converts. We share our framework for developing high-impact content strategies for fast-growing tech startups.",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-white-background-pushpin-map_23-2148510474.jpg",          imageAlt: "Content marketing workflow",          authorName: "Alice Johnson",          authorAvatar: "http://img.b2bpic.net/free-photo/3d-character-emerging-from-smartphone_23-2151336538.jpg",          date: "April 1, 2024"},
+          id: "blog-3",          category: "Content Marketing",          title: "Crafting Engaging Content That Converts for Tech Startups",          excerpt: "Learn the secrets behind creating content that not only attracts but also converts. We share our framework for developing high-impact content strategies for fast-growing tech startups.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ep3bZCXIgKtfCOlEPiXPXMrXMK/uploaded-1780862203061-mcv7r0sq.png",          imageAlt: "Content marketing workflow",          authorName: "Alice Johnson",          authorAvatar: "http://img.b2bpic.net/free-photo/3d-character-emerging-from-smartphone_23-2151336538.jpg",          date: "April 1, 2024"},
       ]}
     />
   </div>
@@ -189,7 +189,7 @@ export default function LandingPage() {
       tag="Get Started"
       title="Ready to Grow Your Business?"
       description="Schedule a free consultation with our experts to discuss your marketing goals and discover how we can help you achieve them. Let's build your success story together."
-      imageSrc="http://img.b2bpic.net/free-photo/first-day-new-job_1098-750.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ep3bZCXIgKtfCOlEPiXPXMrXMK/uploaded-1780862203061-lbyc1grl.png"
       imageAlt="Marketing agency team working together"
       mediaAnimation="blur-reveal"
       inputPlaceholder="Enter your email"
