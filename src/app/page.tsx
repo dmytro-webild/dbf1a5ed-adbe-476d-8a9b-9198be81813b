@@ -79,7 +79,7 @@ export default function LandingPage() {
           handle: "@TechSolutions",
           testimonial: "GrowthCatalyst transformed our lead generation strategy, resulting in a 300% increase in qualified leads. Their data-driven approach is truly unmatched!",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-woman-smiling-kitchen_107420-12357.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-woman-smiling-kitchen_107420-12357.jpg?_wi=1",
           imageAlt: "Sarah Chen, Tech Solutions CEO",
         },
         {
@@ -87,7 +87,7 @@ export default function LandingPage() {
           handle: "@EcomVentures",
           testimonial: "Our e-commerce sales skyrocketed after partnering with GrowthCatalyst. Their paid ads expertise delivered an incredible ROI.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/single-gesture-lifestyle-white-male_1262-2168.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/single-gesture-lifestyle-white-male_1262-2168.jpg?_wi=1",
           imageAlt: "Mark Johnson, Ecom Ventures Founder",
         },
         {
@@ -144,7 +144,7 @@ export default function LandingPage() {
         },
       ]}
       avatarText="Join 2,000+ businesses growing with us"
-      imageSrc="http://img.b2bpic.net/free-photo/shoulder-view-african-american-startup-employee-looking-laptop-screen-with-business-analytics-charts-sitting-desk-close-focus-portable-computer-display-with-sales-results_482257-38698.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/shoulder-view-african-american-startup-employee-looking-laptop-screen-with-business-analytics-charts-sitting-desk-close-focus-portable-computer-display-with-sales-results_482257-38698.jpg?_wi=1"
       imageAlt="Modern marketing agency office with team collaborating"
       showBlur={true}
       textPosition="bottom"
@@ -182,7 +182,7 @@ export default function LandingPage() {
           title: "Paid Media Management",
           description: "Maximize your ad spend ROI with targeted campaigns across Google Ads, social media, and programmatic advertising. We focus on conversions and efficiency.",
           bentoComponent: "animated-bar-chart",
-          imageSrc: "http://img.b2bpic.net/free-photo/shoulder-view-african-american-startup-employee-looking-laptop-screen-with-business-analytics-charts-sitting-desk-close-focus-portable-computer-display-with-sales-results_482257-38698.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/shoulder-view-african-american-startup-employee-looking-laptop-screen-with-business-analytics-charts-sitting-desk-close-focus-portable-computer-display-with-sales-results_482257-38698.jpg?_wi=2",
           imageAlt: "digital marketing globe network",
         },
         {
@@ -190,14 +190,14 @@ export default function LandingPage() {
           description: "Attract, engage, and convert your audience with compelling content that resonates. From blog posts to whitepapers, we craft narratives that drive results.",
           bentoComponent: "reveal-icon",
           icon: Edit,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-woman-smiling-kitchen_107420-12357.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-woman-smiling-kitchen_107420-12357.jpg?_wi=2",
           imageAlt: "digital marketing globe network",
         },
         {
           title: "Conversion Rate Optimization (CRO)",
           description: "Turn more visitors into customers. Our CRO specialists optimize your website and funnels for maximum performance, using A/B testing and user behavior analysis.",
           bentoComponent: "globe",
-          imageSrc: "http://img.b2bpic.net/free-photo/single-gesture-lifestyle-white-male_1262-2168.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/single-gesture-lifestyle-white-male_1262-2168.jpg?_wi=2",
           imageAlt: "digital marketing globe network",
         },
       ]}
