@@ -6,7 +6,7 @@ import BlogCardTwo from '@/components/sections/blog/BlogCardTwo';
 import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FeatureBento from '@/components/sections/feature/FeatureBento';
 import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
-import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboardRotatedCarousel';
+import HeroOverlay from '@/components/sections/hero/HeroOverlay';
 import MetricCardTwo from '@/components/sections/metrics/MetricCardTwo';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
@@ -54,36 +54,17 @@ export default function LandingPage() {
   </div>
 
   <div id="home" data-section="home">
-      <HeroBillboardRotatedCarousel
+      <HeroOverlay
       title="Marketing that drives measurable business growth"
       description="We combine strategy, creativity, and data to build campaigns that convert. Proven results for B2B and ecommerce brands."
       buttons={[
         {
           text: "See Our Work",          href: "#features"},
       ]}
-      carouselItems={[
-        {
-          id: "carousel-1",          imageSrc: "http://img.b2bpic.net/free-photo/shoulder-view-african-american-startup-employee-looking-laptop-screen-with-business-analytics-charts-sitting-desk-close-focus-portable-computer-display-with-sales-results_482257-38698.jpg",          imageAlt: "Modern marketing agency office with team collaborating"
-        },
-        {
-          id: "carousel-2",          imageSrc: "http://img.b2bpic.net/free-photo/business-people-meeting-modern-office_482257-12497.jpg",          imageAlt: "Business meeting in a modern office"
-        },
-        {
-          id: "carousel-3",          imageSrc: "http://img.b2bpic.net/free-photo/business-woman-her-team-analyzing-business-charts_482257-12494.jpg",          imageAlt: "Business woman and team analyzing charts"
-        },
-        {
-          id: "carousel-4",          imageSrc: "http://img.b2bpic.net/free-photo/group-diverse-people-having-business-meeting_482257-12502.jpg",          imageAlt: "Diverse group of people in a business meeting"
-        },
-        {
-          id: "carousel-5",          imageSrc: "http://img.b2bpic.net/free-photo/young-man-working-with-laptop-creative-office_482257-12503.jpg",          imageAlt: "Young man working with a laptop in a creative office"
-        },
-        {
-          id: "carousel-6",          imageSrc: "http://img.b2bpic.net/free-photo/business-man-looking-at-charts-and-graphs_482257-12504.jpg",          imageAlt: "Businessman looking at charts and graphs"
-        }
-      ]}
-      background={{
-        variant: "plain"
-      }}
+      imageSrc="http://img.b2bpic.net/free-photo/shoulder-view-african-american-startup-employee-looking-laptop-screen-with-business-analytics-charts-sitting-desk-close-focus-portable-computer-display-with-sales-results_482257-38698.jpg"
+      imageAlt="Marketing agency team collaboration"
+      showDimOverlay={true}
+      showBlur={true}
     />
   </div>
 
