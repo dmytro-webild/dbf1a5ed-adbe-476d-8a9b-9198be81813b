@@ -116,6 +116,7 @@ export default function LandingPage() {
       <FeatureBento
       textboxLayout="default"
       useInvertedBackground={false}
+      animationType="blur-reveal"
       features={[
         {
           title: "Search Engine Optimization (SEO)",          description: "Boost your organic visibility and drive qualified traffic with our expert SEO strategies, including technical SEO, content optimization, and link building.",          bentoComponent: "reveal-icon",          icon: Search
