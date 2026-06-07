@@ -6,7 +6,7 @@ import BlogCardTwo from '@/components/sections/blog/BlogCardTwo';
 import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FeatureBento from '@/components/sections/feature/FeatureBento';
 import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
-import HeroOverlayTestimonial from '@/components/sections/hero/HeroOverlayTestimonial';
+import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboardRotatedCarousel';
 import MetricCardTwo from '@/components/sections/metrics/MetricCardTwo';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
@@ -54,47 +54,36 @@ export default function LandingPage() {
   </div>
 
   <div id="home" data-section="home">
-      <HeroOverlayTestimonial
+      <HeroBillboardRotatedCarousel
       title="Marketing that drives measurable business growth"
       description="We combine strategy, creativity, and data to build campaigns that convert. Proven results for B2B and ecommerce brands."
-      testimonials={[
-        {
-          name: "Sarah Chen",          handle: "@TechSolutions",          testimonial: "GrowthCatalyst transformed our lead generation strategy, resulting in a 300% increase in qualified leads. Their data-driven approach is truly unmatched!",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-woman-smiling-kitchen_107420-12357.jpg",          imageAlt: "Sarah Chen, Tech Solutions CEO"},
-        {
-          name: "Mark Johnson",          handle: "@EcomVentures",          testimonial: "Our e-commerce sales skyrocketed after partnering with GrowthCatalyst. Their paid ads expertise delivered an incredible ROI.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/single-gesture-lifestyle-white-male_1262-2168.jpg",          imageAlt: "Mark Johnson, Ecom Ventures Founder"},
-        {
-          name: "Emily Rodriguez",          handle: "@InnovateB2B",          testimonial: "From SEO to content, GrowthCatalyst provided a holistic strategy that significantly boosted our online visibility and organic traffic.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-young-businesswoman-looking-camera-office_1301-4957.jpg",          imageAlt: "Emily Rodriguez, Innovate B2B Marketing Director"},
-        {
-          name: "David Lee",          handle: "@GlobalConnect",          testimonial: "Their team deeply understands the B2B landscape. Our engagement metrics improved dramatically, leading to higher conversion rates across the board.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-handsome-bearded-male-wearing-stylish-sui_613910-12110.jpg",          imageAlt: "David Lee, Global Connect VP of Sales"},
-        {
-          name: "Jessica Kim",          handle: "@StartupSpark",          testimonial: "Working with GrowthCatalyst was a game-changer. They provided clear insights and executed campaigns flawlessly, driving real business impact.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-corporate-woman-looks-dreamy-smiles-stands-outside-street-leans-her-head-hands-d_1258-122007.jpg",          imageAlt: "Jessica Kim, Startup Spark CEO"},
-      ]}
       buttons={[
         {
           text: "See Our Work",          href: "#features"},
       ]}
-      avatars={[
+      carouselItems={[
         {
-          src: "http://img.b2bpic.net/free-photo/smiling-female-staff-airport-terminal_107420-85049.jpg",          alt: "Client Avatar 1"},
+          id: "carousel-1",          imageSrc: "http://img.b2bpic.net/free-photo/shoulder-view-african-american-startup-employee-looking-laptop-screen-with-business-analytics-charts-sitting-desk-close-focus-portable-computer-display-with-sales-results_482257-38698.jpg",          imageAlt: "Modern marketing agency office with team collaborating"
+        },
         {
-          src: "http://img.b2bpic.net/free-photo/picture-happy-loving-interracial-couple-posing-attractive-young-caucasian-woman-cheerful-african-guy-neat-clothes-smiling-broadly-expressing-joy-receiving-good-positive-news_343059-1520.jpg",          alt: "Client Avatar 2"},
+          id: "carousel-2",          imageSrc: "http://img.b2bpic.net/free-photo/business-people-meeting-modern-office_482257-12497.jpg",          imageAlt: "Business meeting in a modern office"
+        },
         {
-          src: "http://img.b2bpic.net/free-photo/young-attractive-man-glasses-is-posing-photographer-studio_613910-2638.jpg",          alt: "Client Avatar 3"},
+          id: "carousel-3",          imageSrc: "http://img.b2bpic.net/free-photo/business-woman-her-team-analyzing-business-charts_482257-12494.jpg",          imageAlt: "Business woman and team analyzing charts"
+        },
         {
-          src: "http://img.b2bpic.net/free-photo/black-businessman-sad-expression_1194-2739.jpg",          alt: "Client Avatar 4"},
+          id: "carousel-4",          imageSrc: "http://img.b2bpic.net/free-photo/group-diverse-people-having-business-meeting_482257-12502.jpg",          imageAlt: "Diverse group of people in a business meeting"
+        },
         {
-          src: "http://img.b2bpic.net/free-photo/smiling-business-woman-looking-up-copy-space_1262-3088.jpg",          alt: "Smiling Business Woman Looking up at Copy Space"},
+          id: "carousel-5",          imageSrc: "http://img.b2bpic.net/free-photo/young-man-working-with-laptop-creative-office_482257-12503.jpg",          imageAlt: "Young man working with a laptop in a creative office"
+        },
+        {
+          id: "carousel-6",          imageSrc: "http://img.b2bpic.net/free-photo/business-man-looking-at-charts-and-graphs_482257-12504.jpg",          imageAlt: "Businessman looking at charts and graphs"
+        }
       ]}
-      avatarText="Join 2,000+ businesses growing with us"
-      imageSrc="http://img.b2bpic.net/free-photo/shoulder-view-african-american-startup-employee-looking-laptop-screen-with-business-analytics-charts-sitting-desk-close-focus-portable-computer-display-with-sales-results_482257-38698.jpg"
-      imageAlt="Modern marketing agency office with team collaborating"
-      showBlur={true}
-      textPosition="bottom"
+      background={{
+        variant: "plain"
+      }}
     />
   </div>
 
